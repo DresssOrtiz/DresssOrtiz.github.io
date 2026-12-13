@@ -35,7 +35,7 @@ a { color: inherit; }
 .status-dot { width: 8px; height: 8px; display: inline-block; background: #66a865; border-radius: 50%; box-shadow: 0 0 0 4px rgba(102, 168, 101, .13); animation: pulse 2.2s ease-in-out infinite; }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { font-family: var(--display); }
-h1 { margin-bottom: 34px; font-size: clamp(4.2rem, 8.2vw, 8.1rem); line-height: .89; letter-spacing: -.095em; font-weight: 600; }
+h1 { margin-bottom: 34px; font-size: clamp(4.2rem, 7.2vw, 7rem); line-height: .89; letter-spacing: -.095em; font-weight: 600; }
 .headline-accent { color: var(--orange); }
 .hero-bottom { display: flex; align-items: center; gap: 28px; max-width: 560px; }
 .hero-intro { max-width: 390px; margin: 0; color: #55574f; font-size: 15px; line-height: 1.8; }
